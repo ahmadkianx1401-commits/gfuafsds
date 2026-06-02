@@ -1,0 +1,6 @@
+{
+  "name": "Exam Correction Portal",
+  "description": "A minimalist, beautiful web application for uploading, grading, critiquing, and viewing school exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
